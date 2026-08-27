@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PixelFrame Studio</title>
+    <meta
+      name="description"
+      content="PixelFrame Studio is a modern picture website featuring a curated gallery of nature, travel, portraits, and cinematic photography."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav-bar">
+        <a href="#home" class="brand">
+          <span class="brand-mark">P</span>
+          <span>PixelFrame</span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-links">
+          <a href="#gallery">Gallery</a>
+          <a href="#story">Story</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="btn btn-primary">Book a shoot</a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Art in every frame</p>
+            <h1>Picture stories that move people.</h1>
+            <p>
+              We capture emotion, beauty, and atmosphere through cinematic photography and visual storytelling for brands, couples, and creatives.
+            </p>
+            <div class="hero-actions">
+              <a href="#gallery" class="btn btn-primary">View gallery</a>
+              <a href="#story" class="btn btn-secondary">Our story</a>
+            </div>
+
+            <ul class="stats">
+              <li><strong>12k+</strong><span>photos delivered</span></li>
+              <li><strong>240</strong><span>sessions planned</span></li>
+              <li><strong>4.9</strong><span>average rating</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <div class="main-photo"></div>
+            <div class="floating-card">
+              <span>Featured collection</span>
+              <strong>Golden Hour</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gallery">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">Selected work</p>
+            <h2>Browse our visual world.</h2>
+          </div>
+
+          <div class="filter-bar" aria-label="Gallery filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="travel">Travel</button>
+            <button class="filter-btn" data-filter="portrait">Portrait</button>
+            <button class="filter-btn" data-filter="city">City</button>
+          </div>
+
+          <div class="photo-grid">
+            <article class="photo-card" data-category="nature">
+              <div class="photo photo-1"></div>
+              <div class="photo-info"><h3>Forest Silence</h3><span>Nature</span></div>
+            </article>
+
+            <article class="photo-card" data-category="travel">
+              <div class="photo photo-2"></div>
+              <div class="photo-info"><h3>Coastal Drift</h3><span>Travel</span></div>
+            </article>
+
+            <article class="photo-card" data-category="portrait">
+              <div class="photo photo-3"></div>
+              <div class="photo-info"><h3>Quiet Glow</h3><span>Portrait</span></div>
+            </article>
+
+            <article class="photo-card" data-category="city">
+              <div class="photo photo-4"></div>
+              <div class="photo-info"><h3>Night Pulse</h3><span>City</span></div>
+            </article>
+
+            <article class="photo-card" data-category="nature">
+              <div class="photo photo-5"></div>
+              <div class="photo-info"><h3>Wild Horizon</h3><span>Nature</span></div>
+            </article>
+
+            <article class="photo-card" data-category="travel">
+              <div class="photo photo-6"></div>
+              <div class="photo-info"><h3>Desert Path</h3><span>Travel</span></div>
+            </article>
+
+            <article class="photo-card" data-category="portrait">
+              <div class="photo photo-7"></div>
+              <div class="photo-info"><h3>Soft Light</h3><span>Portrait</span></div>
+            </article>
+
+            <article class="photo-card" data-category="city">
+              <div class="photo photo-8"></div>
+              <div class="photo-info"><h3>Urban Echo</h3><span>City</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section story" id="story">
+        <div class="container story-grid">
+          <div class="story-copy">
+            <p class="eyebrow">Our approach</p>
+            <h2>Photography shaped by light, feeling, and story.</h2>
+            <p>
+              Every image is built around atmosphere and mood. We photograph people and places with a natural eye, creating work that feels honest, polished, and unforgettable.
+            </p>
+
+            <div class="story-points">
+              <div><strong>Editorial</strong><span>Clean, elevated composition</span></div>
+              <div><strong>Natural</strong><span>Authentic emotion and motion</span></div>
+              <div><strong>Timeless</strong><span>Frames designed to last</span></div>
+            </div>
+          </div>
+
+          <div class="story-panel">
+            <div class="story-image"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">Services</p>
+            <h2>Visual experiences for real moments.</h2>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <div class="service-icon">✦</div>
+              <h3>Editorial shoots</h3>
+              <p>Creative sessions for brands, magazines, and personal portfolios.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">◎</div>
+              <h3>Wedding stories</h3>
+              <p>Documenting life’s most meaningful chapters with tenderness and detail.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">▣</div>
+              <h3>Travel projects</h3>
+              <p>Immersive imagery for destinations, campaigns, and adventure brands.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="container footer-wrap">
+        <div class="brand footer-brand">
+          <span class="brand-mark">P</span>
+          <span>PixelFrame</span>
+        </div>
+
+        <p>Captured with intention. <span id="year"></span></p>
+
+        <a href="mailto:hello@pixelframe.studio" class="btn btn-primary">hello@pixelframe.studio</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
